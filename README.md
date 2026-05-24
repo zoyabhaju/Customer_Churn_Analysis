@@ -132,7 +132,8 @@ These insights can help businesses improve customer retention strategies and mar
 
   ## 🗄️ SQL Analysis
   <img width="963" height="168" alt="image" src="https://github.com/user-attachments/assets/06cc3536-ac39-463a-b53f-beb0c0d2ea57" />
-  <img width="623" height="145" alt="image" src="https://github.com/user-attachments/assets/311acba5-3417-4886-9cab-842a61f724b9" />
+  <img width="622" height="130" alt="image" src="https://github.com/user-attachments/assets/6628182f-be7f-4cfe-81a7-ace75e149f67" />
+
 
 ---
 

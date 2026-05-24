@@ -83,9 +83,14 @@ Created an interactive dashboard containing:
 * Prepared a detailed project report
 * Created a PowerPoint presentation using Gamma AI
 
+
+<img width="1536" height="1024" alt="ChatGPT Image May 24, 2026, 08_59_42 AM" src="https://github.com/user-attachments/assets/52d4054c-3235-4bac-b495-74792298e3b0" />
+
 ---
 
 # Dashboard
+
+<img width="900" height="510" alt="image" src="https://github.com/user-attachments/assets/f58eb144-93a4-4f64-85d6-5d8ac4104ef7" />
 
 The Power BI dashboard provides insights into:
 
@@ -98,9 +103,6 @@ The Power BI dashboard provides insights into:
 * Service-level churn trends
 
 The dashboard is fully interactive and supports business decision-making through visual analytics.
-
-<img width="900" height="510" alt="image" src="https://github.com/user-attachments/assets/f58eb144-93a4-4f64-85d6-5d8ac4104ef7" />
-
 
 ---
 
@@ -115,6 +117,22 @@ Key findings from the project:
 * Certain states contributed more to customer churn
 
 These insights can help businesses improve customer retention strategies and marketing campaigns.
+
+---
+
+## Business Impact
+
+- Helped identify high-risk churn customers, enabling better customer retention strategies.
+- Improved business decision-making through interactive dashboards and data-driven insights.
+- Reduced manual reporting effort by implementing an organized ETL and visualization process.
+
+  ---
+
+## Additional Analysis
+
+  ## 🗄️ SQL Analysis
+  <img width="963" height="168" alt="image" src="https://github.com/user-attachments/assets/06cc3536-ac39-463a-b53f-beb0c0d2ea57" />
+  <img width="623" height="145" alt="image" src="https://github.com/user-attachments/assets/311acba5-3417-4886-9cab-842a61f724b9" />
 
 ---
 
@@ -144,6 +162,14 @@ These insights can help businesses improve customer retention strategies and mar
 * Create visualizations
 * Use of DAX functions to create KPIs,measures and calculated columns
 * Add KPIs, charts, slicers, and filters
+
+---
+
+## Future Enhancements
+
+- Implement machine learning models to predict customers who are likely to churn.
+- Automate the ETL process for faster and more efficient data updates.
+- Publish the Power BI dashboard to Power BI Service for online access and sharing.
 
 ---
 

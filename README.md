@@ -90,7 +90,7 @@ Created an interactive dashboard containing:
 
 # Dashboard
 
-<img width="1920" height="1200" alt="Screenshot 2026-07-06 175730" src="https://github.com/user-attachments/assets/5d52104f-d19c-49ba-a9d2-b1aab3b02cb0" />
+<img width="1513" height="845" alt="Screenshot 2026-07-06 175730" src="https://github.com/user-attachments/assets/666f71a5-f1bf-4f4c-8c08-466e4c211c13" />
 
 The Power BI dashboard provides insights into:
 

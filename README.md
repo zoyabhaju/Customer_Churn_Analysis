@@ -90,7 +90,7 @@ Created an interactive dashboard containing:
 
 # Dashboard
 
-<img width="900" height="510" alt="image" src="https://github.com/user-attachments/assets/f58eb144-93a4-4f64-85d6-5d8ac4104ef7" />
+<img width="1920" height="1200" alt="Screenshot 2026-07-06 175730" src="https://github.com/user-attachments/assets/5d52104f-d19c-49ba-a9d2-b1aab3b02cb0" />
 
 The Power BI dashboard provides insights into:
 
@@ -177,4 +177,3 @@ These insights can help businesses improve customer retention strategies and mar
 # Conclusion
 
 This project demonstrates the practical implementation of ETL, SQL, Power BI, and business analytics concepts in a real-world customer churn analysis use case. It highlights how data-driven insights can help organizations improve customer retention and business performance.
-
